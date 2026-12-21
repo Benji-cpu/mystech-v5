@@ -1,0 +1,55 @@
+{
+  "project": "mystech-v5",
+  "startedAt": "2026-12-21T19:51:30.260Z",
+  "finishedAt": "2026-12-21T19:51:31.456Z",
+  "feedback": {
+    "byStatus": {
+      "actioned": 6,
+      "reviewed": 22,
+      "dismissed": 9
+    },
+    "newLast24h": 0,
+    "rows": []
+  },
+  "health": {
+    "stuckReadings": 0,
+    "stuckReadingRows": [],
+    "failedGenerationsLast24h": 0,
+    "failedImageGensLast24h": 0,
+    "idleSharedDecks": 0
+  },
+  "env": {
+    "stabilityKey": true,
+    "geminiKey": true,
+    "blobToken": true
+  },
+  "pipeline": {
+    "fetched": 2,
+    "inserted": 1,
+    "skipped": 1,
+    "wrongAuthorCount": 2,
+    "wrongAuthors": [
+      "hello@mystech.app"
+    ],
+    "buildErrorCount": 0,
+    "recent": [
+      {
+        "vercelDeploymentId": "dpl_42oD2L1pU4FZZExWjNTiS9Xxzoto",
+        "state": "BLOCKED",
+        "errorCode": null,
+        "commitAuthorEmail": "hello@mystech.app",
+        "commitMessage": "digest(json): 2026-12-20",
+        "createdAt": "2026-12-20T19:51:34.257Z"
+      },
+      {
+        "vercelDeploymentId": "dpl_6Z6JSSqoujyQjk5vcep4V24eRLQK",
+        "state": "BLOCKED",
+        "errorCode": null,
+        "commitAuthorEmail": "hello@mystech.app",
+        "commitMessage": "digest(json): 2026-12-19",
+        "createdAt": "2026-12-19T19:51:33.996Z"
+      }
+    ]
+  },
+  "errors": []
+}
